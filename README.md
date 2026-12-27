@@ -1,16 +1,28 @@
 # Winter Night Town: how it was made
 
+![A frosted snow globe on a wooden stand. The words say: Fill my snow globe. It opens at midnight.](globe.jpg)
+
+A squishy snow globe your friends fill for New Year's Eve. Press the frost until it cracks, squeeze it, and see who's waiting in your 2027. Then send it to friends. Each one drops in one little thing, and you can't see what until midnight.
+
+**Play it:** https://winter-night-town.pages.dev/globe?s=github (free, in your browser, no sign-up, best on a phone)
+
+The globe sits in a small 3D town, where you can also burn one thing from 2026 each night.
+
 ![The town at night: snowy cottages, a clock tower and a frozen lake](town.jpg)
-
-A small 3D town you visit for eleven nights around New Year. Each night you burn one thing from 2026, and it becomes part of the town.
-
-**Play it:** https://winter-night-town.pages.dev/?s=github (free, in your browser, no sign-up, best on a phone)
 
 This repo is the write-up, not the source code. It covers what I chose, what each choice cost, and what I'm still unsure about.
 
 ## The idea
 
 I wanted a New Year ritual that takes three minutes a night. You let one thing go, and you ask for one thing. The harder question was what should still be there the next night.
+
+## What changed after people saw it
+
+The first version opened on a map of the whole town, with a lot of doors. Most of my first visitors left without tapping anything.
+
+The part people understood at once was the snow globe, so I made it squishy: the frost cracks, the glass goes soft, and one of twelve characters is inside. Then I gave it a reason to be shared, because a globe that friends fill is more fun than one you fill yourself.
+
+I'm still working on a simpler way in.
 
 ## Six choices
 
@@ -29,6 +41,8 @@ You write a line, pick what it feels like, and burn it. The words are thrown awa
 | Hard to say | a star |
 
 Your browser keeps which thing it was, where it landed and which night. It also keeps your wish for 2027, because the lighthouse has to light it on January 1, and your nickname if you give one. What you burn and what you wish for never leave your browser. If you send a friend a lantern, its message travels inside the link, and I don’t keep it.
+
+When friends fill your snow globe, I keep which little things and emoji were dropped in, never any names, and delete them all after January 31.
 
 I do count visits anonymously, like how many people burned something tonight and which feeling they picked. I also note which country each visit comes from, but I never save the IP address. I never see who you are or what you wrote.
 
@@ -63,11 +77,12 @@ It's for adults, and it isn't therapy. If something you write sounds like you mi
 
 I described what I wanted, tried each version, and said what felt wrong. Claude wrote the code and the first drafts of the script. No AI runs inside the town while you play.
 
-It's a small web page with no accounts. The only thing it sends is the anonymous count above. It opens in English, and the menu has Chinese, Japanese, Korean and Spanish.
+It's a small web page with no accounts. The only things it sends are the anonymous count and the snow globe drops described above. It opens in English, and the menu has Chinese, Japanese, Korean and Spanish.
 
 ## Where I'd like help
 
 - The Japanese, Korean and Spanish lines haven't been checked by native speakers. Corrections are welcome.
+- In your first five seconds, did you know what to do?
 - Is eleven nights too many?
 - Did anything make you want to come back the next night? If not, where did you stop?
 
